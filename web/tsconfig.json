@@ -12,8 +12,14 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
-  },
+       "module": "preserve",
+    "paths": {
+      "@root/*": ["./src/app/root/*"],
+      "@core/*": ["./src/app/core/*"],
+      "@auth/*": ["./src/app/core/feature/auth/*"],
+      "@api/*": ["./src/app/core/api/*"]
+    }
+    },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
