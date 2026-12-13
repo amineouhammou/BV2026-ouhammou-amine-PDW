@@ -3,6 +3,14 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "paths": {
+      "@api/*": ["./src/app/core/api/*"],
+      "@auth/*": ["./src/app/core/feature/auth/*"],
+      "@core/*": ["./src/app/core/*"],
+      "@env": ["./src/environments/environment"],
+      "@root/*": ["./src/app/root/*"]
+    },
+    "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
@@ -12,18 +20,13 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-       "module": "preserve",
-    "paths": {
-      "@root/*": ["./src/app/root/*"],
-      "@core/*": ["./src/app/core/*"],
-      "@auth/*": ["./src/app/core/feature/auth/*"],
-      "@api/*": ["./src/app/core/api/*"]
-    }
-    },
+    "module": "preserve"
+  },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
-    "strictInputAccessModifiers": true
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
   },
   "files": [],
   "references": [
