@@ -1,5 +1,35 @@
 .auth-layout {
-  display: grid;
   min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.intro {
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(2rem, 7vw, 7rem);
+}
+
+.panel {
+  display: grid;
   place-items: center;
+  padding: 2rem;
+}
+
+@media (max-width: 720px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    padding: 1.5rem;
+  }
+
+  .intro h1,
+  .intro p {
+    display: none;
+  }
 }
