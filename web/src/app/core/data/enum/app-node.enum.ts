@@ -1,6 +1,6 @@
 export enum AppNode {
-  AUTH = 'auth',
   DEFAULT = '',
+  AUTH = 'auth',
   LOGIN = 'login',
   REGISTER = 'register',
 }
