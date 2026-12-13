@@ -1,0 +1,19 @@
+.button {
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: white;
+  padding: 0.85rem 1.25rem;
+  cursor: pointer;
+  font-weight: 600;
+  position: relative;
+}
+
+.button--secondary {
+  background: var(--color-secondary-soft);
+  color: var(--color-primary);
+}
+
+.button--full {
+  width: 100%;
+}
