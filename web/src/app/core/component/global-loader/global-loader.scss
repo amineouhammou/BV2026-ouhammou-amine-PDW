@@ -1,0 +1,11 @@
+@media (prefers-reduced-motion: reduce) {
+  .global-loader-ring,
+  .global-loader-core,
+  .global-loader-progress {
+    animation: none;
+  }
+
+  .global-loader-progress {
+    left: 27.5%;
+  }
+}

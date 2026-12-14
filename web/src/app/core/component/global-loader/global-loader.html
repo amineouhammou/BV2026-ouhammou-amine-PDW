@@ -1,0 +1,21 @@
+@if (loader.isLoading()) {
+  <section
+    class="global-loader"
+    role="status"
+    aria-live="polite"
+    aria-busy="true"
+    aria-atomic="true"
+  >
+    <div class="global-loader-panel">
+      <app-brand [inverse]="false" />
+      <div class="global-loader-animation" aria-hidden="true">
+        <span class="global-loader-ring"></span>
+        <span class="global-loader-core"></span>
+      </div>
+      <p class="global-loader-message">{{ loader.message() }}</p>
+      <span class="global-loader-track" aria-hidden="true">
+        <span class="global-loader-progress"></span>
+      </span>
+    </div>
+  </section>
+}
