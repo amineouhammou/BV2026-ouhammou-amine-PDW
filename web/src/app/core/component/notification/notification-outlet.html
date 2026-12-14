@@ -1,0 +1,8 @@
+<aside aria-live="polite">
+  @for (item of notifications.items(); track item.id) {
+    <div class="notice" [class.error]="item.tone === 'error'">
+      {{ item.message }}
+      <button type="button" (click)="notifications.dismiss(item.id)" aria-label="Fermer">×</button>
+    </div>
+  }
+</aside>

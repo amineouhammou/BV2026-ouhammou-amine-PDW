@@ -1,0 +1,11 @@
+.alert {
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  color: var(--color-danger);
+  background: var(--color-danger-soft);
+}
+
+.success {
+  color: var(--color-success);
+  background: var(--color-success-soft);
+}

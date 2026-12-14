@@ -1,0 +1,7 @@
+<div
+  class="alert"
+  [class.success]="tone() === 'success'"
+  [attr.role]="tone() === 'error' ? 'alert' : 'status'"
+>
+  <ng-content />
+</div>
