@@ -1,0 +1,1 @@
+export type AuthSessionDto = { authenticated: true; accountId: string } | { authenticated: false };
