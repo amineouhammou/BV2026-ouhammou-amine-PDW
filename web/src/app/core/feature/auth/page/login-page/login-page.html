@@ -1,0 +1,39 @@
+<section class="auth-card">
+  <h2>Connexion</h2>
+
+  @if (registered) {
+    <app-alert tone="success">Votre compte a été créé. Connectez-vous.</app-alert>
+  }
+
+  @if (formError()) {
+    <app-alert>{{ formError() }}</app-alert>
+  }
+
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <app-form-field label="Adresse e-mail" fieldId="login-email" [error]="emailError()">
+      <input
+        id="login-email"
+        type="email"
+        formControlName="email"
+        autocomplete="email"
+        [attr.aria-invalid]="!!emailError()"
+        [attr.aria-describedby]="emailError() ? 'login-email-error' : null"
+      />
+    </app-form-field>
+
+    <app-form-field label="Mot de passe" fieldId="login-password" [error]="passwordError()">
+      <input
+        id="login-password"
+        type="password"
+        formControlName="password"
+        autocomplete="current-password"
+        [attr.aria-invalid]="!!passwordError()"
+        [attr.aria-describedby]="passwordError() ? 'login-password-error' : null"
+      />
+    </app-form-field>
+
+    <app-button type="submit" [loading]="loading()" [fullWidth]="true">Connexion</app-button>
+  </form>
+
+  <a [routerLink]="AppRoutes.AUTH_REGISTER">Créer un compte</a>
+</section>
